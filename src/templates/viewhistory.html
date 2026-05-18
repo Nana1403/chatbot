@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html class="history_page">
+    <head>
+     <link rel="stylesheet" href="{{ url_for('static', filename='style.css')}}">
+     <link href="https://fonts.googleapis.com/css2?family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&display=swap" rel="stylesheet">
+
+    </head>
+<body>
+    <h1> Chat History</h1>
+  {%if chat%}
+    <div class="box">
+        {% for message in chat %}
+            <div class="message_block {{ 'user_block' if message.user == 'User' else 'Bot' }}">
+    
+                <div class="sender">
+                    <strong>{{ message.user }}</strong>
+                </div>
+    
+                <div class="bot_box">
+                    <p>{{ message.chat }}</p>
+                </div>
+    
+            </div>
+        {% endfor %}
+      </div>
+   {% else %}
+       <p>No chat history yet.</p>
+{% endif %}
+
+<form action="/view_history", method="POST">
+    <div class="save_btn">
+        <button name="save" value="save_pdf">Save As PDF</button>
+    </div>
+</form>
+
+</body>
+</html>

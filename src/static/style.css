@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgb(219, 205, 186);
+    font-family: Cascadia Mono;
+}
+h1{
+    font-size: 85px;
+    text-align: center;
+}
+.box{
+   color: white;
+   width: 50%; 
+   font-size: 20px;
+   margin-left: auto;
+   margin-right: auto; 
+   position: relative;
+   top: 60px;
+   background-color: black;
+   padding: 20px;
+   height: 750px;
+   width: 890px;
+   border-radius: 40px;
+   box-shadow: 10px 10px 20px 10px #888888;
+   overflow-y: auto;
+
+}
+.box_2{
+    position: absolute;
+    top: 969px;
+    left: 550px;
+    height: 120px;
+    width: 800px;
+    background-color: rgb(219, 205, 186);
+    padding: 10px; 
+    border-radius: 40px;
+    border-top: 1px solid #ccc;
+}
+
+input{
+    font-family: Cascadia Mono;
+    color: white;
+    padding: 20px;
+    border-radius: 30px;
+    background-color:black;
+    border: 1px solid white;
+    width: 600px;
+    height:66px;
+}
+
+#input{ 
+   padding-left: 20px
+}
+
+button {
+    font-family: Cascadia Mono;
+    padding: 15px;
+    height: 60px;
+    width: 150px;
+    background-color: black;
+    color: white;
+    position: absolute;
+    top: 12px; 
+    left: 650px;
+    border-radius: 30px; 
+    border: 1px solid white; 
+}
+/* STACKED MESSAGE (DESIGN BETWEEN BOT AND USER) --------------------*/
+.message_block {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.user_block {
+    align-items: flex-end;
+}
+
+.bot_block {
+    align-items: flex-start;
+}
+
+.sender {
+    background-color: rgb(155, 205, 234);
+    color: black;
+    text-align: left;
+    margin-left: 500px;
+    margin-top: 18px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.bot_box {
+    text-align: left;
+    background-color: lightgrey;
+    color: black;
+    border: 3px solid white;
+    margin-top: 18px;
+    margin-right: 500px;
+    padding: 10px;
+    border-radius: 10px;
+    width: 480px;
+}
+
+.message_block:not(:last-child) {
+    margin-bottom: 28px;
+}
+
+/* HISTORY PAGE -----------------------------*/
+.history_page {
+    background-color:rgb(219, 205, 186);
+}
+#chat-btn{
+    font-family: Cascadia Mono;
+    font-size: 15px;
+    padding: 15px 0 15px 0;
+    width: 200px;
+    background-color:rgb(219, 205, 186);
+    color: black;
+    margin-left: auto;
+    margin-right: auto; 
+    position: absolute;
+    top: 90px;
+    right: 650px;
+    border-radius: 30px; 
+    border: 1px solid black; 
+}
+
+.save_btn{
+    position: absolute;
+    top: 930px;
+    left: 230px;
+}
